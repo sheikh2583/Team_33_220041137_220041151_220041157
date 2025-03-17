@@ -1,0 +1,63 @@
+Texture     TexStand       images/megaman/stand_128x64.png
+Texture     TexStandShoot  images/megaman/stand_shoot.png
+Texture     TexRun         images/megaman/run_192x64.png
+Texture     TexRunShoot    images/megaman/run_shoot.png
+Texture     TexJump        images/megaman/jump.png
+Texture     TexAirShoot    images/megaman/air_shoot.png
+Texture     TexBuster      images/megaman/buster16.png
+Texture     TexExplode     images/misc/explosion64.png
+Texture     TexGround      images/mario/ground.png
+Texture     TexBrick       images/mario/brick.png
+Texture     TexBrickDebris images/mario/brick_debris.png
+Texture     TexQuestion    images/mario/question.png
+Texture     TexQuestionHit images/mario/question_hit.png
+Texture     TexCoinSpin    images/mario/coin.png
+Texture     TexTree        images/mario/tree.png
+Texture     TexCastleSmall images/mario/castle_small.png
+Texture     TexFlower      images/mario/flower.png
+Texture     TexBush        images/mario/bush.png
+
+Texture     TexCloudB      images/mario/cloudbig.png
+Texture     TexCloudS      images/mario/cloudsmall.png
+Texture     TexPole        images/mario/flagpole.png
+Texture     TexBushBig     images/mario/bushbig.png
+Texture     TexBushSmall   images/mario/bushsmall.png
+
+
+Animation   Stand          TexStand       2  30
+Animation   StandShoot     TexStandShoot  1   1
+Animation   Run            TexRun         3   7
+Animation   RunShoot       TexRunShoot    3   7
+Animation   Jump           TexJump        1   1
+Animation   AirShoot       TexAirShoot    1   1
+Animation   Buster         TexBuster      1   1
+Animation   Explosion      TexExplode    12   2
+Animation   Ground         TexGround      1   1
+Animation   Brick          TexBrick       1   1
+Animation   BrickDebris    TexBrickDebris 1   1
+Animation   Question       TexQuestion    2  10
+Animation   QuestionHit    TexQuestionHit 1   1
+Animation   CoinSpin       TexCoinSpin    4  10
+Animation   Tree           TexTree        1   1
+Animation   CastleSmall    TexCastleSmall 1   1
+Animation   Flower         TexFlower      1   1
+Animation   Bush           TexBush        1   1
+
+Animation   CloudB         TexCloudB      1   1
+Animation   CloudS         TexCloudS      1   1
+Animation   Pole           TexPole        1   1
+Animation   BushB          TexBushBig     1   1
+Animation   BushS          TexBushSmall   1   1
+
+Sound SEnemyDamaged sounds/zelda_EnemyDamaged.wav
+Sound SEnemyDied sounds/zelda_EnemyDied.wav
+Sound SLinkDamaged sounds/zelda_LinkDamaged.wav
+Sound SLinkDied sounds/zelda_LinkDied.wav
+Sound SLinkLowHP sounds/zelda_LinkLowHealth.wav
+Sound SLinkPickupHeart sounds/zelda_PickupHeart.wav
+Sound SSwordSlash sounds/zelda_SwordSlash.wav
+Sound SWalkingOnStairs sounds/zelda_WalkingOnStairs.wav
+Sound STitleTheme sounds/zelda_TitleTheme.ogg
+
+Font        Tech           fonts/tech.ttf
+Font        Mario          fonts/mario.ttf
