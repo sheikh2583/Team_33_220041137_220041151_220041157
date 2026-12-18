@@ -1,0 +1,4 @@
+# Build output
+*.o
+main
+.DS_Store
