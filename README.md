@@ -29,4 +29,4 @@ assets/    config (assets.txt, level1-3.txt), fonts, sprites, sounds
 main.cpp   entry point
 ```
 
-The sprites and sounds are placeholders taken from classic games and are used here only for coursework.
+Sprites and sounds come from classic games and are included for coursework only.
